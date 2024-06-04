@@ -49,6 +49,7 @@ CBRAIN is a simple user interface with no computer programming expertise require
    * [[Brainstorm]]
    * [[BraTSPipeline]]
    * [[CELLRANGER COUNT]]
+   * [[scRNABOX]]
    * [[fMRI prep]]
    * [[MICAPIPE]] 
    * [[Oxford ASL]]
