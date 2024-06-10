@@ -19,28 +19,29 @@ dnf group install -y "Development Tools"
 
 ```bash
 # Install openssl 1.1.1w
-mkdir ~/.local
+mkdir $HOME/.local
 
 cd /tmp/
-curl -o openssl-1.1.1w.tar.gz  https://ftp.openssl.org/source/old/1.1.1/openssl-1.1.1w.tar.gz
+curl -o openssl-1.1.1w.tar.gz https://openssl.org/source/old/1.1.1/openssl-1.1.1w.tar.gz
 tar -xzvf openssl-1.1.1w.tar.gz
 
 cd /tmp/openssl-1.1.1w
-./config --prefix=/home/cbrain/.local/openssl-1.1w
+./config --prefix=$HOME/.local/openssl-1.1w
 make
 make install
 
 # Fix libaries path and ssl certifcate
-cd ~/.local/openssl-1.1w/
+cd $HOME/.local/openssl-1.1w/
 ln -s lib lib64
+cd lib
 ln -s libcrypto.so.1.1 libcrypto.so.10
 ln -s libssl.so.1.1 libssl.so.10
-cd ssl/
+cd $HOME/.local/openssl-1.1w/ssl/
 ln -s /etc/pki/ca-trust/extracted/pem/tls-ca-bundle.pem cert.pem
 
 # Export env
-export LD_LIBRARY_PATH="/home/cbrain/.local/openssl-1.1w/lib"
-export PATH="/home/cbrain/.local/openssl-1.1w/bin:${PATH}"
+export LD_LIBRARY_PATH="$HOME/.local/openssl-1.1w/lib"
+export PATH="$HOME/.local/openssl-1.1w/bin:${PATH}"
 ```
 
 #### Install rvm
@@ -48,14 +49,15 @@ export PATH="/home/cbrain/.local/openssl-1.1w/bin:${PATH}"
 ```bash
 gpg2 --keyserver hkp://keyserver.ubuntu.com --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB
 \curl -sSL https://get.rvm.io | bash -s stable
-echo 'source $HOME/.rvm/scripts/rvm' >> ~/.bash_profile
-source ~/.bash_profile
+echo 'source $HOME/.rvm/scripts/rvm' >> $HOME/.bash_profile
+source $HOME/.bash_profile
 ```
 
 #### Install ruby
 
 ```bash
 rvm install 2.7 --with-openssl-dir=$HOME/.local/openssl-1.1w
+rvm use 2.7.2
 rvm install 2.7-head --with-openssl-dir=$HOME/.local/openssl-1.1w
 rvm use 2.7-head --default
 ```
