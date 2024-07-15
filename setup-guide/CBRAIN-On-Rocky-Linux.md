@@ -28,7 +28,7 @@ tar -xzvf openssl-1.1.1w.tar.gz
 cd /tmp/openssl-1.1.1w
 ./config --prefix=$HOME/.local/openssl-1.1w
 make
-make install
+make install_sw
 
 # Fix libaries path and ssl certifcate
 cd $HOME/.local/openssl-1.1w/
