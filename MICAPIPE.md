@@ -33,9 +33,9 @@ Process the Launch Task steps and select MICAPIPE tool:
 
 Set up the task parameters according to your analysis
 
-<kbd>![image](https://github.com/aces/cbrain/assets/115739667/708f77b3-8489-4a44-a84f-86dcaec8c155)</kbd>
-
-Please make sure to select all the required processing flags (proc_structural, proc_surfs, T1w string identifier, proc_dwi..) based on your expected results.
+Please make sure to select at least one module by checking the box according to the required processing flags( Structural processing, Surface processing, Post-structural Processing etc..) based on your expected results.
+<kbd>![image](https://github.com/user-attachments/assets/7386195e-9e5a-4264-8f10-a24edaa04f71)
+</kbd>
 
 ## 5. Output (Derivatives)
 
