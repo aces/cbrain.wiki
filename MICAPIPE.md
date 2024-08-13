@@ -33,9 +33,9 @@ Process the Launch Task steps and select MICAPIPE tool:
 
 Set up the task parameters according to your analysis
 
-Please make sure to select at least one module by checking the box according to the required processing flags( Structural processing, Surface processing, Post-structural Processing etc..) based on your expected results.
-<kbd>![image](https://github.com/user-attachments/assets/7386195e-9e5a-4264-8f10-a24edaa04f71)
-</kbd>
+Please select at least one module by checking the box according to the required processing flags (Structural processing, Surface processing, Post-structural Processing etc..) based on your expected results.
+<kbd>![image](https://github.com/user-attachments/assets/19708063-c9ef-4f3a-b986-5056d2e07f0c)</kbd>
+<kbd>![image](https://github.com/user-attachments/assets/223ae50d-99c8-4e15-9ca7-a77d39a1743d)</kbd>
 
 ## 5. Output (Derivatives)
 
