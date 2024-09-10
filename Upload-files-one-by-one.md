@@ -15,7 +15,7 @@ Note: You can easily switch to _Show All files_:
 
 * Click on "Upload File"
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/222531369-ced896d9-6658-4203-b8de-7d15aa3698c9.png)</kbd>
+<kbd>![image](https://github.com/user-attachments/assets/3b7f2e31-93b6-41a3-afaa-a0496ce65d87)</kbd>
 
 * Select files to upload
 * You have the option of uploading zipped (archived) files and extracting them
