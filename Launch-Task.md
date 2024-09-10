@@ -4,8 +4,12 @@ Once the files are uploaded to the project, you will be able to process the data
 * Click on the "Files" tab
 * Select the files needed for the task you are going to run. Please remember you can search files by name, use the filters available to select the files,  for example by File type,  or create a custom filter.
 **Note**: The filter will remain in effect until you clear it, so you may think that files are missing if you forget that it is there. If you want to remove the filter, click on "Clear" link next to "Active Filters".
-* Select all the files you want to run the task on
+* You can easily select the files from _Show only my files_ to _Show All files_:
 
+<kbd>![image](https://github.com/user-attachments/assets/ebc95d33-b71e-42e1-923d-025408d19779)</kbd>
+<kbd>![image](https://github.com/user-attachments/assets/841e1d62-52a2-4571-aa87-feb573a91401)</kbd>
+
+* Select all the files you want to run the task on
 <kbd>![image](https://user-images.githubusercontent.com/115739667/223187261-2e26d337-6cdb-4b2e-9ca5-b743ea9ce374.png)</kbd>
 
 * Click on "Launch"
