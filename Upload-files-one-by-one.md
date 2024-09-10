@@ -6,7 +6,12 @@ If you only have a few files (up to 400MB by file) to upload, you may simply upl
 
 * Click on Files
 
-<kbd>![image](https://user-images.githubusercontent.com/115739667/233457427-85bd7e50-c148-4f3e-b788-1668778756f3.png)</kbd>
+<kbd>![image](https://github.com/user-attachments/assets/b5cd1291-e1f1-4914-82b8-43818f1dd055)
+</kbd>
+
+Note: You can easily switch to _Show All files_:
+
+<kbd>![image](https://github.com/user-attachments/assets/1b708176-970c-437b-9158-982e1ed2f295)<kbd>
 
 * Click on "Upload File"
 
