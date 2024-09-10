@@ -9,10 +9,6 @@ If you only have a few files (up to 400MB by file) to upload, you may simply upl
 <kbd>![image](https://github.com/user-attachments/assets/b5cd1291-e1f1-4914-82b8-43818f1dd055)
 </kbd>
 
-Note: You can easily switch to _Show All files_:
-
-<kbd>![image](https://github.com/user-attachments/assets/1b708176-970c-437b-9158-982e1ed2f295)<kbd>
-
 * Click on "Upload File"
 
 <kbd>![image](https://github.com/user-attachments/assets/3b7f2e31-93b6-41a3-afaa-a0496ce65d87)</kbd>
