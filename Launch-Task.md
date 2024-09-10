@@ -10,7 +10,7 @@ Once the files are uploaded to the project, you will be able to process the data
 <kbd>![image](https://github.com/user-attachments/assets/841e1d62-52a2-4571-aa87-feb573a91401)</kbd>
 
 * Select all the files you want to run the task on
-<kbd>![image](https://user-images.githubusercontent.com/115739667/223187261-2e26d337-6cdb-4b2e-9ca5-b743ea9ce374.png)</kbd>
+<kbd>![image](https://github.com/user-attachments/assets/68adf2e9-7976-4f46-ba8d-f1e8aae1bcc6)</kbd>
 
 * Click on "Launch"
 * Select the Tool you want to run
