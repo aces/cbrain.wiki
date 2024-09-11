@@ -25,6 +25,7 @@ CBRAIN is a simple user interface with no computer programming expertise require
 #### 4. [[Launch Task]]
 
 #### 5. [[Task Status]]
+   1. [[Background Activity]]
 
 #### 6. [[Task Results]]
 
