@@ -55,6 +55,9 @@ You can find more information about the MICAPIPE tool by visiting their [page](h
 
 ### 5.1. Output 'known issue'
 
+You may launch MICAPIPE and the task result is marked as completed but the output files are empty.
+An issue has been raised in the MICAPIPE github page.
+ 
 <kbd>![image](https://github.com/user-attachments/assets/160599ad-eb81-4e37-a464-f31f52eb168a)</kbd>
 
 
