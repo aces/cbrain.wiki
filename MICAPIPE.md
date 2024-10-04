@@ -53,7 +53,8 @@ MICAPIPE includes an integrated module for [Quality Control](https://micapipe.re
 
 You can find more information about the MICAPIPE tool by visiting their [page](https://micapipe.readthedocs.io/en/latest/).
 
+### 5.1. Output 'known issue'
 
-
+<kbd>![image](https://github.com/user-attachments/assets/160599ad-eb81-4e37-a464-f31f52eb168a)</kbd>
 
 
