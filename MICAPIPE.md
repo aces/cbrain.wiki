@@ -56,7 +56,6 @@ You can find more information about the MICAPIPE tool by visiting their [page](h
 ### 5.1. Output 'known issue'
 
 Upon launching MICAPIPE task, if the input content is not sufficient to provide results, the task will be marked as **completed** even though the output files are empty.
-An [issue](https://github.com/MICA-MNI/micapipe/issues/31) has been raised (status closed) in the MICAPIPE github page.
  
 <kbd>![image](https://github.com/user-attachments/assets/160599ad-eb81-4e37-a464-f31f52eb168a)</kbd>
 
