@@ -21,7 +21,7 @@ dnf group install -y "Development Tools"
 # Install openssl 1.1.1w
 mkdir $HOME/.local
 
-cd /tmp/
+cd /tmp
 curl -o openssl-1.1.1w.tar.gz https://openssl.org/source/old/1.1.1/openssl-1.1.1w.tar.gz
 tar -xzvf openssl-1.1.1w.tar.gz
 
@@ -31,12 +31,12 @@ make
 make install_sw; make install_ssldirs
 
 # Fix libaries path and ssl certifcate
-cd $HOME/.local/openssl-1.1.1w/
+cd $HOME/.local/openssl-1.1.1w
 ln -s lib lib64
 cd lib
 ln -s libcrypto.so.1.1 libcrypto.so.10
 ln -s libssl.so.1.1 libssl.so.10
-cd $HOME/.local/openssl-1.1.1w/ssl/
+cd $HOME/.local/openssl-1.1.1w/ssl
 ln -s /etc/pki/ca-trust/extracted/pem/tls-ca-bundle.pem cert.pem
 
 # Export env
@@ -56,9 +56,9 @@ source $HOME/.bash_profile
 #### Install ruby
 
 ```bash
-rvm install 2.7 --with-openssl-dir=$HOME/.local/openssl-1.1w
+rvm install 2.7 --with-openssl-dir=$HOME/.local/openssl-1.1.1w
 rvm use 2.7.2
-rvm install 2.7-head --with-openssl-dir=$HOME/.local/openssl-1.1w
+rvm install 2.7-head --with-openssl-dir=$HOME/.local/openssl-1.1.1w
 rvm use 2.7-head --default
 ```
 
