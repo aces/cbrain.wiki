@@ -26,22 +26,22 @@ curl -o openssl-1.1.1w.tar.gz https://openssl.org/source/old/1.1.1/openssl-1.1.1
 tar -xzvf openssl-1.1.1w.tar.gz
 
 cd /tmp/openssl-1.1.1w
-./config --prefix=$HOME/.local/openssl-1.1w
+./config --prefix=$HOME/.local/openssl-1.1.1w
 make
 make install_sw; make install_ssldirs
 
 # Fix libaries path and ssl certifcate
-cd $HOME/.local/openssl-1.1w/
+cd $HOME/.local/openssl-1.1.1w/
 ln -s lib lib64
 cd lib
 ln -s libcrypto.so.1.1 libcrypto.so.10
 ln -s libssl.so.1.1 libssl.so.10
-cd $HOME/.local/openssl-1.1w/ssl/
+cd $HOME/.local/openssl-1.1.1w/ssl/
 ln -s /etc/pki/ca-trust/extracted/pem/tls-ca-bundle.pem cert.pem
 
 # Export env
-export LD_LIBRARY_PATH="$HOME/.local/openssl-1.1w/lib"
-export PATH="$HOME/.local/openssl-1.1w/bin:${PATH}"
+export LD_LIBRARY_PATH="$HOME/.local/openssl-1.1.1w/lib"
+export PATH="$HOME/.local/openssl-1.1.1w/bin:${PATH}"
 ```
 
 #### Install rvm
