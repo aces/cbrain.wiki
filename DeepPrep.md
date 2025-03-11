@@ -51,7 +51,8 @@ The outputs of DeepPrep have three categories:
 
 You can navigate in the tree directory by expanding each folder and visualize files without the need to download them by simply clicking on the link.
 
-<kbd>![image](https://github.com/aces/cbrain/assets/115739667/22328b43-a529-4b79-87eb-b884529a9b20)</kbd>
+<kbd>![image](https://github.com/user-attachments/assets/5a195a37-8c58-478f-95c0-c560f3f1891e)
+)</kbd>
 
 <kbd>![image](https://github.com/aces/cbrain/assets/115739667/85051f8f-ba0f-4df2-8b16-56358852bb8c)</kbd>
 
