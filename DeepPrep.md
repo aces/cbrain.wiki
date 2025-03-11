@@ -25,13 +25,15 @@ Full information can be found [HERE](https://deepprep.readthedocs.io/en/latest/i
 
 Once your file(s) is uploaded, please select from the Files list:
 
-<kbd>![image](https://github.com/aces/cbrain/assets/115739667/35d5d49a-d86b-4fef-8ed4-7fdc8a10a000)</kbd>
+<kbd>![image](https://github.com/user-attachments/assets/a9f391f0-2e26-4df1-8970-37eb80f78837)
+</kbd>
 
 ## 3. [[Launch Task]]
 
 Process the Launch Task steps and select deepPrep tool:
  
-<kbd>![image](https://github.com/aces/cbrain/assets/115739667/86999c34-0fde-4117-bc56-66d2bafe0512)</kbd>
+<kbd>![image](https://github.com/user-attachments/assets/d0cadd61-81d2-49a9-af48-98b7ace84ef5)
+</kbd>
 
 ## 4. Task parameters
 
