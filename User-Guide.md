@@ -50,10 +50,11 @@ CBRAIN is a simple user interface with no computer programming expertise require
    * [[Brainstorm]]
    * [[BraTSPipeline]]
    * [[CELLRANGER COUNT]]
-   * [[scRNABOX]]
+   * [[deepPrep]]
    * [[fMRI prep]]
    * [[MICAPIPE]] 
    * [[Oxford ASL]]
+   * [[scRNABOX]]
    * [[SimpleFileExtractor]]
    * [[TAPAS PhysIO]]  
      
