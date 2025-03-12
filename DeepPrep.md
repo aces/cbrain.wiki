@@ -39,6 +39,8 @@ Process the Launch Task steps and select deepPrep tool:
 
 Set up the task parameters according to your analysis
 
+<kbd>![image](https://github.com/user-attachments/assets/246a732c-5e95-4367-89e8-3a1726ee1d7e)</kbd>
+
 ## 5. Output (Derivatives)
 
 The outputs of DeepPrep have three categories:
