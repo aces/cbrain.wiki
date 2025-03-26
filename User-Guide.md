@@ -23,7 +23,7 @@ CBRAIN is a simple user interface with no computer programming expertise require
    4. [[Configure a personal Data Provider (CBRAIN)]]
 
 #### 4. [[Launch Task]]
-   1. [[The [Alliance Cloud Connect](https://alliancecan.ca/en/accp) (ACCP) cloud in CBRAIN]]
+   1. [[The [Alliance Cloud Connect pilot](https://alliancecan.ca/en/accp)(ACCP) cloud in CBRAIN]]
 
 #### 5. [[Task Status]]
    1. [[Background Activity]]
