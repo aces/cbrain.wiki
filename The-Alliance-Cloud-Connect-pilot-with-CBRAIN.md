@@ -2,7 +2,7 @@ The [Alliance Cloud Connect (ACCP) Pilot](https://alliancecan.ca/en/accp) (ACCP)
 
 If you are part of the pilot, you will be able to execute your process on the ACCP cloud.
 
-<kdh>![Screenshot 2025-03-26 at 12 40 05 PM](https://github.com/user-attachments/assets/37a4d2d9-4093-450e-a62b-70178c76ad6d)</kdh>
+<kdr>![Screenshot 2025-03-26 at 12 40 05 PM](https://github.com/user-attachments/assets/37a4d2d9-4093-450e-a62b-70178c76ad6d)</kdr>
 
 
 
