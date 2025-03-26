@@ -1,6 +1,6 @@
 The [Alliance Cloud Connect (ACCP) Pilot](https://alliancecan.ca/en/accp) (ACCP) is a project of the Digital Research Alliance of Canada that is prototyping the use of Cloud Computing resources, and CBRAIN is one of the researcher-facing services that are part of the pilot.
 
-If you are part of the pilot, you will be able to execute your process on the ACCP cloud.
+If you are part of the pilot project, you will be able to execute your process on the ACCP cloud.
 
 To do so, please follow those steps:
 * Select your file(s)
