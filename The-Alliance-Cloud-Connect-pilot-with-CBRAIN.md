@@ -3,7 +3,7 @@ The [Alliance Cloud Connect (ACCP) Pilot](https://alliancecan.ca/en/accp) (ACCP)
 If you are part of the pilot, you will be able to execute your process on the ACCP cloud.
 
 To do so, please follow those steps:
-* Select your files
+* Select your file(s)
 * Select the tool 
 * Select the ACCP cloud execution server
 
