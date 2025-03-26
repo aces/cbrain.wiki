@@ -4,9 +4,11 @@ If you are part of the pilot, you will be able to execute your process on the AC
 
 To do so, please follow those steps:
 * Select your file(s)
-* Select the tool 
+* Select the Tool 
 * Select the ACCP cloud execution server
 
 <kbd>![Screenshot 2025-03-26 at 12 40 05 PM](https://github.com/user-attachments/assets/37a4d2d9-4093-450e-a62b-70178c76ad6d)</kbd>
 
 Please note though that the pilot is only an experimental configuration and therefore may have unforeseen technical issues that are outside the control of the CBRAIN team.
+
+If you have any questions or feedback, please do not hesitate to reach out to us at [support@neurohub.ca](mailto:support@neurohub.ca).
