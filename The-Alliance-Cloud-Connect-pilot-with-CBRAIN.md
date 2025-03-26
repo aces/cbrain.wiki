@@ -5,7 +5,7 @@ If you are part of the pilot project, you will be able to execute your process o
 To do so, please follow those steps:
 * Select your file(s)
 * Select the Tool 
-* Select the ACCP cloud execution server
+* Select the _Accpclou_d execution server
 
 <kbd>![Screenshot 2025-03-26 at 12 40 05 PM](https://github.com/user-attachments/assets/37a4d2d9-4093-450e-a62b-70178c76ad6d)</kbd>
 
