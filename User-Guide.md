@@ -57,6 +57,7 @@ CBRAIN is a simple user interface with no computer programming expertise require
    * [[Oxford ASL]]
    * [[scRNABOX]]
    * [[SimpleFileExtractor]]
-   * [[TAPAS PhysIO]]  
+   * [[TAPAS PhysIO]]
+   * [[dcm2bids]]
      
 #### 13. [[Acknowledging CBRAIN]]
