@@ -1,0 +1,1 @@
+The dcm2bids tool will easily help convert your DICOMS to BIDS. It reorganizes NIfTI files using dcm2niix into the Brain Imaging Data Structure (BIDS).
