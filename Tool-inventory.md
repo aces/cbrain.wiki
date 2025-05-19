@@ -7,6 +7,7 @@ In this section, we will find tutorial for a selection of CBRAIN Tools to guide 
 * [[CELLRANGER COUNT]]
 * [[DeepPrep]]
 * [[Explore ASL]]
+* [[FreeSurfer]]
 * [[MICAPIPE]] 
 * [[Oxford ASL]]
 * [[scRNAbox]]
