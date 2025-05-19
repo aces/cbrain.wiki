@@ -12,6 +12,15 @@ To run your analysis in CBRAIN, please follow the steps:
 
 Please note the following prerequisites:
 1. Free licence file
+
+To use the FreeSurfer tool and make it operational, you must first obtain a licence key. Obtaining the licence is free and comes in the form of a license.txt file. Once you have obtained the license.txt file, please upload it to CBRAIN and put the file in your system project.
+
+Make sure the file is set to the type "FreeSurfer License". You only need to do this once.
+
+Then you can launch Free Surfer 7.2.0 by selecting the tool 'FreeSurferReconAll' and your NII input file, it will automatically use your license file too. Freesurfer (v7.4.1 most recent version) is available to all users.
+
+You can download the licence key by clicking on this link [[https://surfer.nmr.mgh.harvard.edu/fswiki/License]]
+
 2. Input format: **Single NIfTI file**. 
 
 FreeSurfer tool can only take one NIfTi file input at a time to run it successfully.
@@ -23,11 +32,13 @@ To create a CBRAIN File list, please:
 - select "Create a file list"
 The file list will be created in your current project.
 
+<kbd>![image](https://github.com/user-attachments/assets/4547039a-c20b-485f-a6c6-1f30cfa3366c)</kbd>
+
 ## 3. [[Launch Task]]
 
-Process the Launch Task steps and select ExploreASL tool, the server where you want to launch and the version:
+Process the Launch Task steps and select FreeSurferReconAll tool, the server where you want to launch and the version:
  
-<kbd>![image](https://github.com/aces/cbrain/assets/115739667/0c634375-9843-4c70-97cd-fb9de0cb3f4e)</kbd>
+<kbd>![image](https://github.com/user-attachments/assets/9567c1dd-e66e-4a99-8403-1ca093cec3de)</kbd>
 
 ## 4. Task parameters
 
