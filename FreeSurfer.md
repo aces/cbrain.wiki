@@ -36,11 +36,9 @@ The file list will be created in your current project.
 
 ## 3. [[Launch Task]]
 
-Process the Launch Task steps and select FreeSurferReconAll tool, the server where you want to launch and the version:
+Process the Launch Task steps and select the FreeSurferReconAll tool, the server where you want to launch and the version:
  
-<kbd>
-![image](https://github.com/user-attachments/assets/339496e5-9907-4091-8a71-080e12414777)
-</kbd>
+<kbd>![image](https://github.com/user-attachments/assets/339496e5-9907-4091-8a71-080e12414777)</kbd>
 
 ## 4. Task parameters
 
