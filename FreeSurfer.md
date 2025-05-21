@@ -38,7 +38,7 @@ The file list will be created in your current project.
 
 Process the Launch Task steps and select the FreeSurferReconAll tool, the server where you want to launch and the version:
  
-<kbd>![image](https://github.com/user-attachments/assets/339496e5-9907-4091-8a71-080e12414777)</kbd>
+
 
 ## 4. Task parameters
 
@@ -48,7 +48,7 @@ Process the Launch Task steps and select the FreeSurferReconAll tool, the server
 **Note**: 
 * Any field marked with an * is mandatory, like _Input folder_. 
 
-<kbd>![image](https://github.com/aces/cbrain/assets/115739667/832009be-b4b5-4008-90be-0a605e80b0fb)</kbd>
+<kbd>![image](https://github.com/user-attachments/assets/339496e5-9907-4091-8a71-080e12414777)</kbd>
 
 * Study parameters are available and optional: you can specify sessions name, sessions options.
 
