@@ -37,9 +37,9 @@ The file list will be created in your current project.
 ## 3. [[Launch Task]]
 
 Process the Launch Task steps and select the FreeSurferReconAll tool, the server where you want to launch and the version:
+
+<kbd>![image](https://github.com/user-attachments/assets/a2f81373-d213-4ab1-8493-081c86aa3670)</kbd>
  
-
-
 ## 4. Task parameters
 
 * Select where you want to _Save results to_ and to which _Project_
@@ -47,6 +47,7 @@ Process the Launch Task steps and select the FreeSurferReconAll tool, the server
 
 **Note**: 
 * Any field marked with an * is mandatory, like _Input folder_. 
+* Remember, the FreeSurfer licence you saved in your system project will be automatically selected from there.
 
 <kbd>![image](https://github.com/user-attachments/assets/339496e5-9907-4091-8a71-080e12414777)</kbd>
 
@@ -66,7 +67,7 @@ You can navigate in the tree directory by expanding each folder and visualize fi
 
 ## <img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">WARMING NOTE:
 
-The status of your task might be `Completed`, however you might not have any results. It usually caused by the input file.
+The status of your task might be `Completed`, however you might not have any results. It is usually caused by the input file.
 
 For example of an ouput file that actually was `not Completed`:
 
