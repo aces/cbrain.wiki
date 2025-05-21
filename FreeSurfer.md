@@ -55,6 +55,10 @@ Then click on  _Start FreeSurferReconall_
 
 <kbd>![image](https://github.com/user-attachments/assets/11a2295e-fc13-47eb-994e-5ec08c29ddfd)</kbd>
 
+You can monitor the task by going to the task tab and checking on status:
+
+<kbd>![image](https://github.com/user-attachments/assets/c1626faa-86e3-4ddb-9fc1-7ccce200b289)</kbd>
+
 
 ## 5. Output 
 
