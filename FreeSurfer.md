@@ -62,17 +62,12 @@ You can monitor the task by going to the task tab and checking on status:
 
 ## 5. Output 
 
-
-
 You can navigate in the tree directory by expanding each folder and visualize files without the need to download them by simply clicking on the link. Once the image is loaded, you will be able to change the settings such as the color map or the threshold for examples.
 
-<kbd>![image](https://github.com/aces/cbrain/assets/115739667/4dfa5f29-df19-463a-9da8-02b10e5a4934)</kbd>
-
-<kbd>![image](https://github.com/aces/cbrain/assets/115739667/5aa0e58d-d758-47cd-a0c2-57b0fb587116)</kbd>
 
 ## <img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">WARMING NOTE:
 
-<kbd>![image](https://github.com/aces/cbrain/assets/115739667/b021d0fe-1f66-4a9e-90c5-efa414a0de34)</kbd>
+<kbd></kbd>
 
 If you have any issue or questions,  please don't hesitate to contact us @support@neurohub.ca
 
