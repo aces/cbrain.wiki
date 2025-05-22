@@ -62,12 +62,11 @@ You can monitor the task by going to the task tab and checking on status:
 
 ## 5. Output 
 
-You can navigate in the tree directory by expanding each folder and visualize files without the need to download them by simply clicking on the link. Once the image is loaded, you will be able to change the settings such as the color map or the threshold for examples.
+You can navigate in the tree directory by expanding each folder and visualize files without the need to download them by simply clicking on the link. Once the image is loaded, you will be able to adjust settings such as the colour map or threshold, for example.
 
+<kbd>![image](https://github.com/user-attachments/assets/acc0d997-fe44-4d63-810b-77dbe962e98d)</kbd>
+<kbd>![image](https://github.com/user-attachments/assets/70adaad4-062b-4a7c-b79d-bbf5f20fa572)</kbd>
+<kbd>![image](https://github.com/user-attachments/assets/e0cdabc3-e948-47d5-9e90-e2c09d86aadf)</kbd>
 
-## <img src= "https://user-images.githubusercontent.com/115739667/223515025-f546da2a-831c-4478-abec-4ae7f2db6942.png" width="50">WARMING NOTE:
-
-<kbd></kbd>
-
-If you have any issue or questions,  please don't hesitate to contact us @support@neurohub.ca
+If you have any issues or questions,  please don't hesitate to contact us @support@neurohub.ca
 
