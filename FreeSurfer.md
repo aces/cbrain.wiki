@@ -12,7 +12,7 @@ To run your analysis in CBRAIN, please follow the steps:
 
 Please note the following prerequisites:
 
-1. FreeSurfer licence file
+1. **FreeSurfer licence file**
 
 To use the FreeSurfer tool and make it operational, you must first obtain a licence key. Obtaining the licence is free and comes in the form of a license.txt file. Once you have obtained the license.txt file, please upload it to CBRAIN and put the file in your system project.
 
