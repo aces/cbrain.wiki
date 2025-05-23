@@ -18,11 +18,11 @@ To use the FreeSurfer tool and make it operational, you must first obtain a lice
 
 Make sure the file is set to the type "FreeSurfer License". You only need to do this once.
 
-Then you can launch Free Surfer 7.2.0 by selecting the tool 'FreeSurferReconAll' and your NII input file, it will automatically use your license file too. Freesurfer (v7.4.1 most recent version) is available to all users.
+Then you can launch Free Surfer by selecting the tool 'FreeSurferReconAll' and your NII input file, it will automatically use your license file too. Freesurfer (v7.4.1 most recent version) is available to all users.
 
 You can download the licence key by clicking on this [LINK](https://surfer.nmr.mgh.harvard.edu/fswiki/License). 
 
-2. Input format: **Single NIfTI file**. 
+2. Input format: **Single NIfTI file** 
 
 The FreeSurfer tool can only take one NIfTi file input at a time to run it successfully.
 If you want to select multiple NIfTI files and run FreeSurfer, then you will have to create a CBRAIN file list.
