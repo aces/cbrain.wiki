@@ -20,7 +20,7 @@ Make sure the file is set to the type "FreeSurfer License". You only need to do 
 
 Then you can launch Free Surfer 7.2.0 by selecting the tool 'FreeSurferReconAll' and your NII input file, it will automatically use your license file too. Freesurfer (v7.4.1 most recent version) is available to all users.
 
-You can download the licence key by clicking on this [LINK](https://surfer.nmr.mgh.harvard.edu/fswiki/License) 
+You can download the licence key by clicking on this [LINK](https://surfer.nmr.mgh.harvard.edu/fswiki/License). 
 
 2. Input format: **Single NIfTI file**. 
 
