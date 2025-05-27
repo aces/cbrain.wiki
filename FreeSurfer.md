@@ -47,7 +47,7 @@ Process the Launch Task steps and select the FreeSurferReconAll tool, the server
 * Set up the task parameters according to your analysis.
 
 **Note**: 
-* Any field marked with an * is mandatory, like _Input folder_. 
+* Any field marked with an * is mandatory. 
 * Remember, the FreeSurfer licence you saved in your system project will be automatically selected from there.
 
 <kbd>![image](https://github.com/user-attachments/assets/339496e5-9907-4091-8a71-080e12414777)</kbd>
