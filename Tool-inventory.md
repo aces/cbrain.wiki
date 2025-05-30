@@ -10,6 +10,7 @@ In this section, we will find tutorial for a selection of CBRAIN Tools to guide 
 * [[FreeSurfer]]
 * [[MICAPIPE]] 
 * [[Oxford ASL]]
+* [[qEEG]]
 * [[scRNAbox]]
 * [[SimpleFileExtractor]]
 * [[TAPAS PhysIO]] 
