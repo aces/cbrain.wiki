@@ -7,7 +7,8 @@ Quantitative Electroencephalography ([qEEG](https://qeegsupport.com/what-is-qeeg
 #### Select your input files
 
 Please note the following prerequisites:
-The qEEG tool has more limited input than the EEG tool. One is the [Neuronic](https://www.neuronic.online/blog/the-role-of-the-qeeg-in-personalized-photobiomodulation-therapy) PLG files (these are the ones that require the .INF file), and another one is a formatted TXT file (the structure of this file is specified in this [video](https://www.youtube.com/watch?v=2ljoZQktLos)). There is a third structure, which is a MATLAB file.
+
+Please note that the qEEG tool has more limited input than the EEG tool. One is the [Neuronic](https://www.neuronic.online/blog/the-role-of-the-qeeg-in-personalized-photobiomodulation-therapy) PLG files (these are the ones that require the .INF file), and another one is a formatted TXT file (the structure of this file is specified in this [video](https://www.youtube.com/watch?v=2ljoZQktLos)). There is a third structure, which is a MATLAB file.
 
 For this tutorial, we got the input file from [HarMNqEEG Github](https://github.com/tperezdevelopment/HarMNqEEG/tree/master/example_data/raw_data/MC0000003) page.
 You can also get data from the [QEEGT-Toolbox GitHub ](https://github.com/CCC-members/QEEGT-Toolbox/tree/master/EEGexample) page.
