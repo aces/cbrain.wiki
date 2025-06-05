@@ -1,7 +1,5 @@
 Quantitative Electroencephalography ([qEEG](https://qeegsupport.com/what-is-qeeg-or-brain-mapping/)) is a procedure that processes the recorded EEG activity from a multi-electrode recording using a computer. This multi-channel EEG data is processed with various algorithms, such as the “Fourier” classically, or in more modern applications “Wavelet” analysis). The digital data is statistically analyzed, sometimes comparing values with “normative” database reference values. The processed EEG is commonly converted into color maps of brain functioning called “Brain maps”.
 
-You can learn more about [What is a qEEG and how does it work](https://www.neuronic.online/blog/the-role-of-the-qeeg-in-personalized-photobiomodulation-therapy)
-
 ## 1. [[Create a project]]
 
 ## 2. [[Upload files]]
@@ -12,17 +10,7 @@ Please note the following prerequisites:
 The qEEG tool has more limited input than the EEG tool. One is the [Neuronic](https://www.neuronic.online/blog/the-role-of-the-qeeg-in-personalized-photobiomodulation-therapy) PLG files (these are the ones that require the .INF file), and another one is a formatted TXT file (the structure of this file is specified in this [video](https://www.youtube.com/watch?v=2ljoZQktLos)). There is a third structure, which is a MATLAB file.
 
 For this tutorial, we got the input file from [HarMNqEEG Github](https://github.com/tperezdevelopment/HarMNqEEG/tree/master/example_data/raw_data/MC0000003) page.
-
-2. BIDS format validation 
-
-Any new dataset has to be BIDS-compliant (see specifications at http://bids-specification.readthedocs.io/) and should be validated with tools provided by BIDS, such as the BIDS-validator available in CBRAIN.
-
-3. The FreeSurfer License
-
-DeepPrep uses FreeSurfer tools and thus requires a valid license.
-To obtain a FreeSurfer license, simply register for free at https://surfer.nmr.mgh.harvard.edu/registration.html.
-
-Full information can be found [HERE](https://deepprep.readthedocs.io/en/latest/index.html)
+You can also get data from the [QEEGT-Toolbox GitHub ](https://github.com/CCC-members/QEEGT-Toolbox/tree/master/EEGexample) page.
 
 Once your file(s) is uploaded, please select from the Files list:
 
