@@ -7,10 +7,11 @@ You can learn more about [What is a qEEG and how does it work](https://www.neuro
 ## 2. [[Upload files]]
 
 #### Select your input files
-Please note the following prerequisites:
-1. 
 
-DeepPrep is able to end-to-end preprocess anatomical and functional MRI data for different data size ranging from a single participant to a HUGE dataset. It is also flexible to run the anatomical part or functional part that requires a complete Recon folder to be specified. The DeepPrep workflow takes the directory of the dataset that is to be processed as the input, which is required to be in the valid BIDS format. 
+Please note the following prerequisites:
+The qEEG tool has more limited input than the EEG tool. One is the [Neuronic](https://www.neuronic.online/blog/the-role-of-the-qeeg-in-personalized-photobiomodulation-therapy) PLG files (these are the ones that require the .INF file), and another one is a formatted TXT file (the structure of this file is specified in this [video](https://www.youtube.com/watch?v=2ljoZQktLos)). There is a third structure, which is a MATLAB file.
+
+For this tutorial, we got the input file from [HarMNqEEG Github](https://github.com/tperezdevelopment/HarMNqEEG/tree/master/example_data/raw_data/MC0000003) page.
 
 2. BIDS format validation 
 
