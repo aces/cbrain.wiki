@@ -31,19 +31,14 @@ Set up the task parameters according to your analysis
 
 <kbd>![image](https://github.com/user-attachments/assets/246a732c-5e95-4367-89e8-3a1726ee1d7e)</kbd>
 
-## 5. Output (Derivatives)
+## 5. Output
 
-The outputs of DeepPrep have three categories:
+Once the output is available, the results are loaded in a tabbed display and show the results as 2D topographic maps or 3D tomographic images, depending on the data type.
 
-* Anatomical derivatives: The anatomical images are preprocessed through motion correction, tissue segmentation, cortical surface reconstruction, volume and cortical surface registration, and etc.
+The CBRAIN visualization tool opens a graphical user interface, in which all qEEGt results can be visualized:
+Either raw or Z spectra at the sensors space at each frequency, synchronized with the corresponding 3D tomographic maps at the sources, for the narrow band model (high resolution spectral model).
 
-* Functional derivatives: The functional images are preprocessed through motion correction, slice timing correction, susceptibility distortion correction, confounds estimation, and registration to both standard and non-standard spaces.
-
-* Visual reports: For better visualization and understanding of the entire process, DeepPrep generates a visual report for each subject.
-
-You can navigate in the tree directory by expanding each folder and visualize files without the need to download them by simply clicking on the link.
-
-<kbd>![image](https://github.com/user-attachments/assets/5a195a37-8c58-478f-95c0-c560f3f1891e)
+<kbd>!
 )</kbd>
 
 <kbd>![image](https://github.com/user-attachments/assets/c289a4c5-d9ed-470e-9b69-393f4872576c)</kbd>
