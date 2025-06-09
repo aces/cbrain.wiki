@@ -15,8 +15,7 @@ You can also get data from the [QEEGT-Toolbox GitHub ](https://github.com/CCC-me
 
 Once your file(s) is uploaded, please select from the Files list:
 
-<kbd>![image](https://github.com/user-attachments/assets/a9f391f0-2e26-4df1-8970-37eb80f78837)
-</kbd>
+<kbd>![image](https://github.com/user-attachments/assets/467a4d0c-0c7e-4181-b1a2-0c8595aebcce)</kbd>
 
 ## 3. [[Launch Task]]
 
