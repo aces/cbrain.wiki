@@ -37,8 +37,7 @@ Once the output is available, the results are loaded in a tabbed display and sho
 The CBRAIN visualization tool opens a graphical user interface, in which all qEEGt results can be visualized:
 Either raw or Z spectra at the sensors space at each frequency, synchronized with the corresponding 3D tomographic maps at the sources, for the narrow band model (high resolution spectral model).
 
-<kbd>!
-)</kbd>
+<kbd>![image](https://github.com/user-attachments/assets/0b5c191b-33ed-49db-8ae1-058a8ba13bfc)</kbd>
 
 <kbd>![image](https://github.com/user-attachments/assets/c289a4c5-d9ed-470e-9b69-393f4872576c)</kbd>
 
