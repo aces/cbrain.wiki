@@ -48,7 +48,7 @@ Either raw or Z spectra at the sensors space at each frequency, synchronized wit
 
 <kbd>![image](https://github.com/user-attachments/assets/0b5c191b-33ed-49db-8ae1-058a8ba13bfc)</kbd>
 
-<kbd>![image](https://github.com/user-attachments/assets/c289a4c5-d9ed-470e-9b69-393f4872576c)</kbd>
+<kbd></kbd>
 
-<kbd>![image](https://github.com/user-attachments/assets/03b95ab6-4c24-402e-afd5-8901aea288f4)</kbd>
+<kbd></kbd>
 
