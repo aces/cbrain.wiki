@@ -37,7 +37,11 @@ Set up the task parameters according to your analysis
 
 ## 5. Output
 
-Once the output is available, the results are loaded in a tabbed display and show the results as 2D topographic maps or 3D tomographic images, depending on the data type.
+You can monitor the task and once completed click on the output link:
+
+<kbd>![image](https://github.com/user-attachments/assets/8c9b5663-d148-46de-acd9-00917fafc9ae)</kbd>
+
+The results will be loaded in a tabbed display and show the results as 2D topographic maps or 3D tomographic images, depending on the data type.
 
 The CBRAIN visualization tool opens a graphical user interface, in which all qEEGt results can be visualized:
 Either raw or Z spectra at the sensors space at each frequency, synchronized with the corresponding 3D tomographic maps at the sources, for the narrow band model (high resolution spectral model).
