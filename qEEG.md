@@ -13,22 +13,27 @@ Please note that the qEEG tool has more limited input than the EEG tool. One is 
 For this tutorial, we got the input file from [HarMNqEEG Github](https://github.com/tperezdevelopment/HarMNqEEG/tree/master/example_data/raw_data/MC0000003) page.
 You can also get data from the [QEEGT-Toolbox GitHub ](https://github.com/CCC-members/QEEGT-Toolbox/tree/master/EEGexample) page.
 
+Note: the input file extensions in the GitHub are in capital, you will have to change to lowercase to provide a proper input format.
+
 Once your file(s) is uploaded, please select from the Files list:
 
 <kbd>![image](https://github.com/user-attachments/assets/467a4d0c-0c7e-4181-b1a2-0c8595aebcce)</kbd>
 
 ## 3. [[Launch Task]]
 
-Process the Launch Task steps and select deepPrep tool:
+Process the Launch Task steps, select the execution server and version of your choice and launch qEEG tool:
  
-<kbd>![image](https://github.com/user-attachments/assets/d0cadd61-81d2-49a9-af48-98b7ace84ef5)
-</kbd>
+<kbd>![image](https://github.com/user-attachments/assets/1f9cd985-e29b-48ea-8688-27ee06e8f09a)</kbd>
 
 ## 4. Task parameters
 
 Set up the task parameters according to your analysis
 
-<kbd>![image](https://github.com/user-attachments/assets/246a732c-5e95-4367-89e8-3a1726ee1d7e)</kbd>
+<kbd>![image](https://github.com/user-attachments/assets/6f174505-dc8f-4300-aeac-4bf43cdc7b89)</kbd>
+
+<kbd>![image](https://github.com/user-attachments/assets/0c4f298d-3eaf-4c9e-87b9-26e7339673ef)</kbd>
+
+<kbd>![image](https://github.com/user-attachments/assets/fc79c378-de4d-4f6e-9a02-9ebc66c796a7)</kbd>
 
 ## 5. Output
 
