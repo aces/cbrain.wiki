@@ -1,7 +1,5 @@
 Quantitative Electroencephalography ([qEEG](https://qeegsupport.com/what-is-qeeg-or-brain-mapping/)) is a procedure that processes the recorded EEG activity from a multi-electrode recording using a computer. This multi-channel EEG data is processed with various algorithms, such as the “Fourier” classically, or in more modern applications “Wavelet” analysis). The digital data is statistically analyzed, sometimes comparing values with “normative” database reference values. The processed EEG is commonly converted into colour maps of brain functioning called “Brain maps”.
 
-Learn more about [A Quantitative EEG Toolbox for the MNI Neuroinformatics Ecosystem: Normative SPM of EEG Source Spectra](https://www.frontiersin.org/journals/neuroinformatics/articles/10.3389/fninf.2020.00033/full#supplementary-material) and the benefit of its integration in CBRAIN.
-
 ## 1. [[Create a project]]
 
 ## 2. [[Upload files]]
@@ -51,11 +49,13 @@ You can monitor the task, and once completed, click on the output link:
 The results will be loaded in a tabbed display and show the results as 2D topographic maps or 3D tomographic images, depending on the data type.
 
 The CBRAIN visualization tool opens a graphical user interface, in which all qEEGt results can be visualized:
-Either raw or Z spectra at the sensors space at each frequency, synchronized with the corresponding 3D tomographic maps at the sources, for the narrow band model (high resolution spectral model).
+Either raw or Z spectra at the sensors' space at each frequency, synchronized with the corresponding 3D tomographic maps at the sources, for the narrow band model (high resolution spectral model).
 
 <kbd>![image](https://github.com/user-attachments/assets/0b5c191b-33ed-49db-8ae1-058a8ba13bfc)</kbd>
 
 <kbd></kbd>
 
 <kbd></kbd>
+
+Learn more about [A Quantitative EEG Toolbox for the MNI Neuroinformatics Ecosystem: Normative SPM of EEG Source Spectra](https://www.frontiersin.org/journals/neuroinformatics/articles/10.3389/fninf.2020.00033/full#supplementary-material) and the benefit of its integration in CBRAIN.
 
