@@ -42,7 +42,7 @@ Set up the task parameters according to your analysis
 
 ## 5. Output
 
-You can monitor the task, and once completed, click on the output link:
+Once the task is completed, click on the output link:
 
 <kbd>![image](https://github.com/user-attachments/assets/8c9b5663-d148-46de-acd9-00917fafc9ae)</kbd>
 
