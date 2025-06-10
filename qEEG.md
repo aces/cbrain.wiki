@@ -12,7 +12,7 @@ Please note the following prerequisites:
 
 * There are three input file formats currently available: 
   1. The newly defined extension of the Brain Imaging Data Structure to handle EEG data (BIDS-EEG), 
-  2. A specific for the [Neuronic](https://www.neuronic.online/blog/the-role-of-the-qeeg-in-personalized-photobiomodulation-therapy)PLG format (they require the .INF file) created by the Cuban Neuroscience Center 
+  2. A specific for the [Neuronic](https://www.neuronic.online/blog/the-role-of-the-qeeg-in-personalized-photobiomodulation-therapy) PLG format (they require the .INF file) created by the Cuban Neuroscience Center 
   3. The third one is for an ASCII file in a specific formatted TXT file 
 
 For this tutorial, we got the input file from [HarMNqEEG Github](https://github.com/tperezdevelopment/HarMNqEEG/tree/master/example_data/raw_data/MC0000003) page.
