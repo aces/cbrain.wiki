@@ -1,4 +1,6 @@
-Quantitative Electroencephalography ([qEEG](https://qeegsupport.com/what-is-qeeg-or-brain-mapping/)) is a procedure that processes the recorded EEG activity from a multi-electrode recording using a computer. This multi-channel EEG data is processed with various algorithms, such as the “Fourier” classically, or in more modern applications “Wavelet” analysis). The digital data is statistically analyzed, sometimes comparing values with “normative” database reference values. The processed EEG is commonly converted into color maps of brain functioning called “Brain maps”.
+Quantitative Electroencephalography ([qEEG](https://qeegsupport.com/what-is-qeeg-or-brain-mapping/)) is a procedure that processes the recorded EEG activity from a multi-electrode recording using a computer. This multi-channel EEG data is processed with various algorithms, such as the “Fourier” classically, or in more modern applications “Wavelet” analysis). The digital data is statistically analyzed, sometimes comparing values with “normative” database reference values. The processed EEG is commonly converted into colour maps of brain functioning called “Brain maps”.
+
+More information about [A Quantitative EEG Toolbox for the MNI Neuroinformatics Ecosystem: Normative SPM of EEG Source Spectra](https://www.frontiersin.org/journals/neuroinformatics/articles/10.3389/fninf.2020.00033/full#supplementary-material) and the benefit of its integration in CBRAIN.
 
 ## 1. [[Create a project]]
 
@@ -8,12 +10,17 @@ Quantitative Electroencephalography ([qEEG](https://qeegsupport.com/what-is-qeeg
 
 Please note the following prerequisites:
 
-Please note that the qEEG tool has more limited input than the EEG tool. One is the [Neuronic](https://www.neuronic.online/blog/the-role-of-the-qeeg-in-personalized-photobiomodulation-therapy) PLG files (these are the ones that require the .INF file), and another one is a formatted TXT file (the structure of this file is specified in this [video](https://www.youtube.com/watch?v=2ljoZQktLos)). There is a third structure, which is a MATLAB file.
+* Upload a dataset in an accepted format by the qEEGt, which can be done via the web-based interface or through a secure FTP server. Data should be compressed as a tar.gz file.
+
+* There are three input file formats currently available: 
+  * one for the newly defined extension of the Brain Imaging Data Structure to handle EEG data (BIDS-EEG), 
+  * one specific for the [Neuronic](https://www.neuronic.online/blog/the-role-of-the-qeeg-in-personalized-photobiomodulation-therapy)PLG format (they require the .INF file)created by the Cuban Neuroscience Center 
+  * and a third one for an ASCII file in a specific formatted TXT file 
 
 For this tutorial, we got the input file from [HarMNqEEG Github](https://github.com/tperezdevelopment/HarMNqEEG/tree/master/example_data/raw_data/MC0000003) page.
 You can also get data from the [QEEGT-Toolbox GitHub ](https://github.com/CCC-members/QEEGT-Toolbox/tree/master/EEGexample) page.
 
-Note: the input file extensions in the GitHub are in capital, you will have to change to lowercase to provide a proper input format.
+Note: The input file extensions on GitHub are in capital. You will have to change the extension to lowercase to provide a proper input format.
 
 Once your file(s) is uploaded, please select from the Files list:
 
@@ -37,7 +44,7 @@ Set up the task parameters according to your analysis
 
 ## 5. Output
 
-You can monitor the task and once completed click on the output link:
+You can monitor the task, and once completed, click on the output link:
 
 <kbd>![image](https://github.com/user-attachments/assets/8c9b5663-d148-46de-acd9-00917fafc9ae)</kbd>
 
