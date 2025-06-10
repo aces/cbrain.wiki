@@ -1,6 +1,6 @@
 Quantitative Electroencephalography ([qEEG](https://qeegsupport.com/what-is-qeeg-or-brain-mapping/)) is a procedure that processes the recorded EEG activity from a multi-electrode recording using a computer. This multi-channel EEG data is processed with various algorithms, such as the “Fourier” classically, or in more modern applications “Wavelet” analysis). The digital data is statistically analyzed, sometimes comparing values with “normative” database reference values. The processed EEG is commonly converted into colour maps of brain functioning called “Brain maps”.
 
-More information about [A Quantitative EEG Toolbox for the MNI Neuroinformatics Ecosystem: Normative SPM of EEG Source Spectra](https://www.frontiersin.org/journals/neuroinformatics/articles/10.3389/fninf.2020.00033/full#supplementary-material) and the benefit of its integration in CBRAIN.
+Learn more about [A Quantitative EEG Toolbox for the MNI Neuroinformatics Ecosystem: Normative SPM of EEG Source Spectra](https://www.frontiersin.org/journals/neuroinformatics/articles/10.3389/fninf.2020.00033/full#supplementary-material) and the benefit of its integration in CBRAIN.
 
 ## 1. [[Create a project]]
 
