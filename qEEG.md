@@ -46,7 +46,7 @@ Once the task is completed, click on the output link:
 
 <kbd>![image](https://github.com/user-attachments/assets/8c9b5663-d148-46de-acd9-00917fafc9ae)</kbd>
 
-CBRAIN generates a File Collection output, which you will have to change to MOD Collection. Please go to edit and change the TYPE to MOD Collection:
+CBRAIN generates a _File Collection_ output, which you will have to change to MOD Collection. Please go to edit and change _Type _to **MOD Collection:**
 
 <kbd>![image](https://github.com/user-attachments/assets/bfa25594-7083-427e-afd9-58c73e59ba00)</kbd>
 
