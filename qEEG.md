@@ -18,7 +18,7 @@ Please note the following prerequisites:
 For this tutorial, we got the input file (PLG format) from [HarMNqEEG Github](https://github.com/tperezdevelopment/HarMNqEEG/tree/master/example_data/raw_data/MC0000003) page.
 You can also get data from the [QEEGT-Toolbox GitHub ](https://github.com/CCC-members/QEEGT-Toolbox/tree/master/EEGexample) page.
 
-Note: The input file extensions on GitHub are in capital. You will have to change the extension to lowercase to provide a proper input format.
+Note: The input file extension on GitHub is in capital. You will have to change the extension to lowercase to provide a proper input format.
 
 Once your file(s) is uploaded, please select from the Files list:
 
