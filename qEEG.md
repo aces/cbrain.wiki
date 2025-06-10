@@ -15,7 +15,7 @@ Please note the following prerequisites:
   2. A specific for the [Neuronic](https://www.neuronic.online/blog/the-role-of-the-qeeg-in-personalized-photobiomodulation-therapy) PLG format (that require the .INF file) created by the Cuban Neuroscience Center 
   3. The third one is for an ASCII file in a specific formatted TXT file 
 
-For this tutorial, we got the input file from [HarMNqEEG Github](https://github.com/tperezdevelopment/HarMNqEEG/tree/master/example_data/raw_data/MC0000003) page.
+For this tutorial, we got the input file (PLG format) from [HarMNqEEG Github](https://github.com/tperezdevelopment/HarMNqEEG/tree/master/example_data/raw_data/MC0000003) page.
 You can also get data from the [QEEGT-Toolbox GitHub ](https://github.com/CCC-members/QEEGT-Toolbox/tree/master/EEGexample) page.
 
 Note: The input file extensions on GitHub are in capital. You will have to change the extension to lowercase to provide a proper input format.
