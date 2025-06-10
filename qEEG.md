@@ -11,9 +11,9 @@ Please note the following prerequisites:
 * Upload a dataset in an accepted format by the qEEGt, which can be done via the web-based interface or through a secure FTP server. Data should be compressed as a tar.gz file.
 
 * There are three input file formats currently available: 
-  * one for the newly defined extension of the Brain Imaging Data Structure to handle EEG data (BIDS-EEG), 
-  * one specific for the [Neuronic](https://www.neuronic.online/blog/the-role-of-the-qeeg-in-personalized-photobiomodulation-therapy)PLG format (they require the .INF file)created by the Cuban Neuroscience Center 
-  * and a third one for an ASCII file in a specific formatted TXT file 
+  1. The newly defined extension of the Brain Imaging Data Structure to handle EEG data (BIDS-EEG), 
+  2. A specific for the [Neuronic](https://www.neuronic.online/blog/the-role-of-the-qeeg-in-personalized-photobiomodulation-therapy)PLG format (they require the .INF file) created by the Cuban Neuroscience Center 
+  3. The third one is for an ASCII file in a specific formatted TXT file 
 
 For this tutorial, we got the input file from [HarMNqEEG Github](https://github.com/tperezdevelopment/HarMNqEEG/tree/master/example_data/raw_data/MC0000003) page.
 You can also get data from the [QEEGT-Toolbox GitHub ](https://github.com/CCC-members/QEEGT-Toolbox/tree/master/EEGexample) page.
