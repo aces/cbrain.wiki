@@ -46,10 +46,10 @@ Once the task is completed, click on the output link:
 
 <kbd>![image](https://github.com/user-attachments/assets/8c9b5663-d148-46de-acd9-00917fafc9ae)</kbd>
 
-CBRAIN generates a File Collection output, which you will have to change to MOD Collection.
-Please go to edit and change the TYPE to MOD Collection:
+CBRAIN generates a File Collection output, which you will have to change to MOD Collection. Please go to edit and change the TYPE to MOD Collection:
 
 <kbd>![image](https://github.com/user-attachments/assets/bfa25594-7083-427e-afd9-58c73e59ba00)</kbd>
+
 <kbd>![image](https://github.com/user-attachments/assets/349fe7b6-41f7-4bba-8f2c-5fff13edaf56)</kbd>
 
 The results will be loaded in a tabbed display and show the results as 2D topographic maps or 3D tomographic images, depending on the data type.
@@ -58,10 +58,6 @@ The CBRAIN visualization tool opens a graphical user interface, in which all qEE
 Either raw or Z spectra at the sensors' space at each frequency, synchronized with the corresponding 3D tomographic maps at the sources, for the narrow band model (high resolution spectral model).
 
 <kbd>![image](https://github.com/user-attachments/assets/0b5c191b-33ed-49db-8ae1-058a8ba13bfc)</kbd>
-
-<kbd></kbd>
-
-<kbd></kbd>
 
 Learn more about [A Quantitative EEG Toolbox for the MNI Neuroinformatics Ecosystem: Normative SPM of EEG Source Spectra](https://www.frontiersin.org/journals/neuroinformatics/articles/10.3389/fninf.2020.00033/full#supplementary-material) and the benefit of its integration in CBRAIN.
 
