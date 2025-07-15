@@ -61,6 +61,6 @@ CBRAIN is a simple user interface with no computer programming expertise require
    * [[SimpleFileExtractor]]
    * [[TAPAS PhysIO]]
    * [[dcm2bids]]
-   * [[dcn2nii]]
+   * [[dcm2nii]]
      
 #### 13. [[Acknowledging CBRAIN]]
