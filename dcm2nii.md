@@ -8,6 +8,8 @@ DCM2NII attempts to convert images from the proprietary scanner format to the NI
 #### Select your input files
 Please note the following prerequisites:
 
+
+https://3dicomviewer.com/dicom-library/
 ## 3. [[Launch Task]]
 
 Process the Launch Task steps and select dcm2nii tool:
@@ -23,5 +25,3 @@ Set up the task parameters according to your analysis
 
 ## 5. Output (Derivatives)
 
-
-https://3dicomviewer.com/dicom-library/
