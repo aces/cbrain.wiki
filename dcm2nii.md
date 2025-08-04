@@ -6,10 +6,12 @@ DCM2NII attempts to convert images from the proprietary scanner format to the NI
 ## 2. [[Upload files]]
 
 #### Select your input files
+
 Please note the following prerequisites:
+For this tutorial, we got dicom input file collection from an Open data source [3dicomeviewer](https://3dicomviewer.com/dicom-library/)
 
+<kbd><img width="1465" height="454" alt="image" src="https://github.com/user-attachments/assets/4c3fd6b4-b8b1-4bdc-b4a7-c7ed6d31f627" /></kbd>
 
-https://3dicomviewer.com/dicom-library/
 ## 3. [[Launch Task]]
 
 Process the Launch Task steps and select dcm2nii tool:
