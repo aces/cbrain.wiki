@@ -45,9 +45,9 @@ You can also compare multiple files side by side by using the *Quality Control* 
 
 * Select the files of your interest,
 * Go to More,
-* click on Quality Control. 
+* Click on Quality Control. 
 
-You will visualize the 2 first files. To compare to the other files, you can simply click on_ Next File_  or_ Previous File_ to navigate through your file selection.
+You will visualize the 2 first files. To compare to the other files, you can simply click on _ Next File_  or _ Previous File_ to navigate through your file selection.
 
 <kbd><img width="2283" height="392" alt="image" src="https://github.com/user-attachments/assets/efc3d331-9ff5-44d0-a6ab-984a4c206636" /></kbd>
 
