@@ -47,7 +47,7 @@ You can also compare multiple files side by side by using the *Quality Control* 
 * Go to More,
 * Click on Quality Control. 
 
-You will visualize the 2 first files. To compare to the other files, you can simply click on  *Next File*  or *Previous File* to navigate through your file selection.
+You will visualize the two first files. To compare to the other files, you can simply click on  *Next File*  or *Previous File* to navigate through your file selection.
 
 <kbd><img width="2283" height="392" alt="image" src="https://github.com/user-attachments/assets/efc3d331-9ff5-44d0-a6ab-984a4c206636" /></kbd>
 
