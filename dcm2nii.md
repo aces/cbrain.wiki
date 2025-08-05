@@ -23,7 +23,8 @@ Process the Launch Task steps and select dcm2nii tool:
 
 Set up the task parameters according to your analysis
 
-<kbd></kbd>
+<kbd><img width="2212" height="1315" alt="image" src="https://github.com/user-attachments/assets/4932df93-7579-43c1-8a9c-f034afcbcf46" />
+</kbd>
 
 ## 5. Output (Derivatives)
 
