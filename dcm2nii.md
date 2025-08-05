@@ -41,7 +41,7 @@ When the task is completed, the output will be available in the files.
 
 CBRAIN provides the [Visualization](https://github.com/aces/cbrain/wiki/Visualization) capability without the need of downloading the file, either input or output with a simple and fast click.
 
-Please note, you can also compare mulitple files side by side by using the Quality Control feature:
+You can also compare multiple files side by side by using the *Quality Control** feature:
 
 <kbd><img width="2283" height="392" alt="image" src="https://github.com/user-attachments/assets/efc3d331-9ff5-44d0-a6ab-984a4c206636" /></kbd>
 
