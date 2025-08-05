@@ -36,3 +36,5 @@ When the task is completed, the output will be available in the files.
 
 <kbd><img width="2827" height="1297" alt="image" src="https://github.com/user-attachments/assets/b6475b86-e543-450e-bd6e-9c911c474a15" /></kbd>
 
+## 6. Visualization
+
