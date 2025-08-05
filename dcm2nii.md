@@ -27,6 +27,7 @@ Set up the task parameters according to your analysis
 </kbd>
 
 The task will be launched in the background and you can monitor the Current status:
+
 <kbd><img width="1980" height="392" alt="image" src="https://github.com/user-attachments/assets/58760937-8c00-4e8c-8387-a2c319256b57" /></kbd>
 
 
