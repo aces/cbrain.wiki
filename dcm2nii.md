@@ -45,7 +45,8 @@ Please note, you can also compare mulitple files side by side by using the Quali
 
 <kbd><img width="2283" height="392" alt="image" src="https://github.com/user-attachments/assets/efc3d331-9ff5-44d0-a6ab-984a4c206636" /></kbd>
 
-<kbd><img width="2283" height="392" alt="image" src="https://github.com/user-attachments/assets/c9148350-6d19-436b-9206-8ab76b7299bf" /><kbd/>
+<kbd><img width="2283" height="492" alt="image" src="https://github.com/user-attachments/assets/b90e2812-29df-4679-abb1-6c4aec839b23" />
+<kbd/>
 
 
 
