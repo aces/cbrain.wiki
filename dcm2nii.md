@@ -10,7 +10,7 @@ DCM2NII attempts to convert images from the proprietary scanner format to the NI
 Please note the following prerequisites:
 For this tutorial, we got DICOM input file collection from an Open data source [3dicomeviewer](https://3dicomviewer.com/dicom-library/)
 
-<kbd><img width="1753" height="492" alt="image" src="https://github.com/user-attachments/assets/29340a50-3883-404b-b59a-70a6bd49dcf7" />
+<kbd><img width="1853" height="592" alt="image" src="https://github.com/user-attachments/assets/29340a50-3883-404b-b59a-70a6bd49dcf7" />
 </kbd>
 
 ## 3. [[Launch Task]]
