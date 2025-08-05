@@ -17,8 +17,7 @@ For this tutorial, we got DICOM input file collection from an Open data source [
 
 Process the Launch Task steps and select dcm2nii tool:
  
-<kbd>
-</kbd>
+<kbd><img width="2711" height="1355" alt="image" src="https://github.com/user-attachments/assets/794d398f-fe57-43ff-953a-0a79d3efe38e" /></kbd>
 
 ## 4. Task parameters
 
