@@ -43,6 +43,6 @@ CBRAIN provides the [Visualization](https://github.com/aces/cbrain/wiki/Visualiz
 
 Please note, you can also compare mulitple files side by side by using the Quality Control feature:
 
-<kbd><img width="1980" height="395" alt="image" src="https://github.com/user-attachments/assets/efc3d331-9ff5-44d0-a6ab-984a4c206636" /></kbd>
+<kbd><img width="2283" height="492" alt="image" src="https://github.com/user-attachments/assets/efc3d331-9ff5-44d0-a6ab-984a4c206636" /></kbd>
 
 
