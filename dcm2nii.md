@@ -39,5 +39,5 @@ When the task is completed, the output will be available in the files.
 
 ## 6. [[Visualization]]
 
-CBRAIN provides the [Visualization](https://github.com/aces/cbrain/wiki/Visualization)capability without the need of downloading the files, either input or output by a simple click of the file of your interest.
+CBRAIN provides the [Visualization](https://github.com/aces/cbrain/wiki/Visualization) capability without the need of downloading the file, either input or output with a simple and fast click.
 
