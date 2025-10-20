@@ -39,11 +39,8 @@ A complete diagram can be generated using [RailRoady](https://github.com/preston
   also explain to you the role and typical location of all files in
   the code tree.
 
-  CBRAIN uses the "Rails 3.2-Stable" branch of Rails running under
-  Ruby 2.0 or better. A newer version of Rails is available (Rails 4), 
-  but the codebase needs extensive modifications to get it running 
-  under that version, and this will only happen in a future
-  release.
+  CBRAIN uses the "Rails 5" branch of Rails under
+  Ruby 2.7 or better. 
 
 * Third, create the code documentation. Once you have installed
   the code base, a bash script located in "script/make_local_doc.sh"
