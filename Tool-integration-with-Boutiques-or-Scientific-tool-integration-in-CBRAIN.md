@@ -28,7 +28,7 @@ Tools have been integrated via 3 different methods:
 2. Write a boutique descriptor for your tool. See here:
     - [Install Boutiques](https://github.com/boutiques/boutiques)
     - Write a Boutiques descriptor for your tool. Boutiques allow you to describe your tool in a JSON file.
-    - Learn more about a command line boutiques utility `bosh` with interactive tutorial [here](https://github.com/boutiques/tutorial/blob/master/notebooks/boutiques-tutorial.ipynb)
+    - Follow Steps 1-4 of the interactive tutorial [here](https://github.com/boutiques/tutorial/blob/master/notebooks/boutiques-tutorial.ipynb)
     - Use the command line tool '`bosh validate`' to validate your descriptor.
 
 3. Test your descriptor in CBRAIN with the **BoutiquesDescriptorMaker** tool. This tool is a fake interface generator that takes a descriptor and previews what a final integration would look like.
