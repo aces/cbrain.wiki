@@ -86,7 +86,7 @@ In order to help CBRAIN make efficient use of resources, please do not place lar
 
 
 **10. Use DockerHub.**
-Within CBRAIN, most of the tools are containerized with Docker and submitted to [DockerHub](https://hub.docker.com/), with CBRAIN executing them with Apptainer.  It is recommended to containerize your tool first using Docker and then converting it to the APptainer sif format, but directly building the container in Apptainer is possible. You can learn about Docker from the official [Docker Getting Started Guide](https://docs.docker.com/get-started/), or alternatively through various video tutorials available on [YouTube](https://youtu.be/zJ6WbK9zFpI?si=7J5ISbtaGf4ZaTJW).  Topics such as tagging, bind mounts, volumes, base images and layered containerization are particularly relevant when looking to learn about containerizing a tool for integration in CBRAIN.
+Within CBRAIN, most of the tools are containerized with Docker and submitted to [DockerHub](https://hub.docker.com/), with CBRAIN executing them with Apptainer.  It is recommended to containerize your tool first using Docker and then converting it to the Apptainer sif format, but directly building the container in Apptainer is possible. You can learn about Docker from the official [Docker Getting Started Guide](https://docs.docker.com/get-started/), or alternatively through various video tutorials available on [YouTube](https://youtu.be/zJ6WbK9zFpI?si=7J5ISbtaGf4ZaTJW).  Topics such as tagging, bind mounts, volumes, base images and layered containerization are particularly relevant when looking to learn about containerizing a tool for integration in CBRAIN.
 
 
 **11. Use DockerHub tags to codify the tool version and stability.**
@@ -98,4 +98,4 @@ While Apptainer aims to fully support Docker, there are a few differences to tak
 
 
 **13. For MATLAB-based tools.**
-Often MATLAB-based tools, especially earlier versions, require compilation so as to avoid run-time license connection issues, and to also properly work with the command line interface.  See our [recommendations](https://docs.google.com/document/d/1ziBeVfbnA_QuDyqus_ZfkYDKqKstJxNU_p69csfVexg/edit#heading=h.ltp1n4elo5zf) regarding the integration of MATLAB tools into CBRAIN for specific examples.
+Often MATLAB-based tools, especially earlier versions, require compilation so as to avoid run-time license connection issues, and to also properly work with the command line interface.  See our [recommendations](https://docs.google.com/document/d/1ziBeVfbnA_QuDyqus_ZfkYDKqKstJxNU_p69csfVexg) regarding the integration of MATLAB tools into CBRAIN for specific examples.
