@@ -28,7 +28,7 @@ Tools have been integrated via 3 different methods:
 2. Write a boutique descriptor for your tool. See here:
     - [Install Boutiques](https://github.com/boutiques/boutiques)
     - Write a Boutiques descriptor for your tool. Boutiques allow you to describe your tool in a JSON file.
-    - See step 1 [here](https://github.com/boutiques/tutorial/blob/master/notebooks/boutiques-tutorial.ipynb)
+    - Learn more about a command line boutiques utility `bosh` with interactive tutorial [here](https://github.com/boutiques/tutorial/blob/master/notebooks/boutiques-tutorial.ipynb)
     - Use the command line tool '`bosh validate`' to validate your descriptor.
 
 3. Test your descriptor in CBRAIN with the **BoutiquesDescriptorMaker** tool. This tool is a fake interface generator that takes a descriptor and previews what a final integration would look like.
@@ -60,10 +60,6 @@ Ideally, keep the Boutiques descriptor in a repository separate from the tool co
 
 **3. File Permissions within the container.**
 Make sure that within the container, the tool file permissions allow for unprivileged user access.  For example, if your tool script is brain_map.py, then set the permissions using chmod a+rx brain_map.py.  HPC clusters, such as those of the Alliance, do not give users root access.  Therefore CBRAIN needs to be able to run your tool as an unprivileged user. 
-
-
-
-
 
 
 **4. Do not make assumptions about the work directory.**
