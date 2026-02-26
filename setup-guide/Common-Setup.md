@@ -212,13 +212,13 @@ then either you did not log out or RVM was not installed properly.
 #### ii. Ruby
 
 It is important to consider which version of Ruby to install. CBRAIN
-has been tested and deployed on many Ruby versions including Ruby 2.2.0. This is the version that is currently
+has been tested and deployed on Ruby 2.7. This is the version that is currently
 recommended (minor upgrades to this version are fine too). Ruby versions before 2.0 may not work well.
 
 In the following steps, RVM is used to install Ruby.
 
 ```bash
-rvm install 2.4.1
+rvm install 2.7.1
 ```
 
 This is often a step where problems occur; to install Ruby there are
@@ -232,8 +232,8 @@ Once Ruby is installed, use the following commands for RVM to use it
 as a default whenever you connect:
 
 ```bash
-rvm use 2.4.1
-rvm --default 2.4.1
+rvm use 2.7.1
+rvm --default 2.7.1
 ```
 
 You can run 'rvm info' again to make sure this version is selected.
