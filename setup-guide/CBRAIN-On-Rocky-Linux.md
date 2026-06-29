@@ -22,7 +22,7 @@ dnf group install -y "Development Tools"
 mkdir $HOME/.local
 
 cd /tmp
-curl -o openssl-1.1.1w.tar.gz https://github.com/openssl/openssl/releases/download/OpenSSL_1_1_1w/openssl-1.1.1w.tar.gz
+curl -L -o openssl-1.1.1w.tar.gz https://github.com/openssl/openssl/releases/download/OpenSSL_1_1_1w/openssl-1.1.1w.tar.gz
 tar -xzvf openssl-1.1.1w.tar.gz
 
 cd /tmp/openssl-1.1.1w
