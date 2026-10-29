@@ -1,6 +1,6 @@
-If you don't already have one, you will first have to [Request a cbrain account](https://portal.cbrain.mcgill.ca/signups/new).
+If you don't already have one, you will first have to [Request a CBRAIN account](https://portal.cbrain.mcgill.ca/signups/new).
 
-As a [cbrain](https://cbrain.ca/) user, you have access to diverse multimodal and multidisciplinary large-scale research data. You will be able to create your own projects, invite collaborators, collect data, run, store and share analyses in [cbrain](https://cbrain.ca/).
+As a [CBRAIN](https://cbrain.ca/) user, you have access to diverse multimodal and multidisciplinary large-scale research data. You will be able to create your own projects, invite collaborators, collect data, run, store and share analyses in [CBRAIN](https://cbrain.ca/).
 
 The typical workflow in CBRAIN will be the following:
 
